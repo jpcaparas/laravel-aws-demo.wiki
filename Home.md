@@ -36,6 +36,14 @@ There's a variety of reasons on why people want to learn (and eventually embrace
 
 ---
 
+> *Why Laravel? You could just have used PHP.*
+
+The AWS _PHP_ SDK, as the name implies, can be used with vanilla PHP; a framework isn't required. For the purposes of brevity and illustration, however, I decided to use [Laravel](https://laravel.com/), a rapid application development framework built using PHP. Laravel comes with routing and dependency injection out of the box, so I don't have to worry anymore about those things.
+
+Plus, a number of PHP developers, both intermediate and advanced, use Laravel for projects ranging from blogs to full-on SaaS applications. It makes sense to use it for this demo.
+
+---
+
 > **Are there SDKs for other languages? PHP isn't my thing.**
 
 Why, of course! Head on over to [their GitHub repo](https://github.com/aws?utf8=%E2%9C%93&q=sdk&type=&language=) to discover SDKs for various languages (e.g. Java, JavaScript Go, Python). Because these SDKs are officially maintained, you don't have to worry about losing support in the future.
