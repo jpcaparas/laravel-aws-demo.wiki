@@ -6,6 +6,8 @@ _This demo assumes that you have some **intermediate experience with PHP** and *
 
 # Overview
 
+🚨 [_A note about security credentials_](A-note-about-security-credentials) 🚨
+
 You're probably here because you want to learn more on **what this demo is about** and **who its for**.
 
 This repo was meant to give PHP developers who are still on the fence a basic understanding of how to:
