@@ -1,0 +1,7 @@
+# Overview
+
+AWS discourages using your root credentials. Instead, it promotes _limiting_ *who* can access resources and *what* resources can be accessed by issuing granular permissions attached to individual credentials. From [their IAM page](http://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html):
+
+> AWS Identity and Access Management (IAM) is a web service that helps you securely control access to AWS resources for your users. You use IAM to control who can use your AWS resources (authentication) and how they can use resources (authorization).
+
+For this demo, we'll be using credentials limited to *only* the services we'll be using. That's a good start.
