@@ -6,4 +6,6 @@ AWS discourages using your root credentials. Instead, it promotes _limiting_ *wh
 
 ![IAM page](https://i.imgur.com/26g2n6F.png)
 
-For this demo, we'll be using credentials limited to *only* the services we'll be using. That's a good start.
+For this demo, we'll be using credentials limited to *only* the services we'll be using. It's not perfect by any means, but it's a good start:
+
+![iam-credentials](https://i.imgur.com/mjvqqTP.png)
