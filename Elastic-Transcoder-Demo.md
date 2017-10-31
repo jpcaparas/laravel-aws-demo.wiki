@@ -54,6 +54,8 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
     ![transcode-progress](https://i.imgur.com/PR1Y8ub.png)
 
+    _(In this case, it took less than 10 seconds for it to finish.)_
+
 1. Visit the bucket that stores transcoded files. Notice that the file has shrunk from 32MB to a measly 1MB after being transcoded and compressed in a matter of seconds, a fraction of the time it would have taken on a local server:
 
     ![transcode-success](https://i.imgur.com/6EyGpmwl.png)
@@ -73,3 +75,9 @@ The solution to this is Elastic Transcoder (ET). With ET, you only pay for the r
 1. Transcoding the files into a common container format,
 2. Compressing them to reasonable file sizes, and
 3. Storing the files in the cloud (via S3)
+
+---
+
+> Can we use a different transcoding preset?
+
+Yes, of course. [There are a variety of presets available](http://docs.aws.amazon.com/elastictranscoder/latest/developerguide/system-presets.html) at your disposal. For this demo, I've set the default preset to be `1351620000001-000061` (`Generic 320x240`).
