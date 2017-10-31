@@ -16,7 +16,7 @@ This repo was meant to give PHP developers who are still on the fence a basic un
 1. Use AWS services in real-world scenarios. Here are examples covered in this demo:
     1. [S3](https://aws.amazon.com/s3/) - File storage service 👉🏼 [guide doc](S3-Demo)
     1. [Rekognition](https://aws.amazon.com/rekognition/) - Image analysis 👉🏼 [guide doc](Rekognition-Demo)
-    1. [Elastic Transcoder](https://aws.amazon.com/elastictranscoder/) - video compression and transcoding 👉🏼 [guide doc](#)
+    1. [Elastic Transcoder](https://aws.amazon.com/elastictranscoder/) - video compression and transcoding 👉🏼 [guide doc](Elastic-Transcoder-Demo)
 
 # Frequently asked questions
 
