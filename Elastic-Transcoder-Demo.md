@@ -44,7 +44,7 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
    - `AWS_ET_BUCKET_OUT`
    - `AWS_ET_BUCKET_THUMBS`
 
-1. Run `php artisan config:cache`.
+1. Run `php artisan config:clear`.
     
 1. Send a POST request to the `aws/et/transcode` URI. It should contain the file that is going to be transcoded. You can get a few free ones [here](http://standaloneinstaller.com/blog/big-list-of-sample-videos-for-testers-124.html):
 
@@ -52,7 +52,7 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
 1. You should start receiving a continuous stream of notifications from AWS on where the transcoding job is at:
 
-   
+    ![transcode-progress](https://i.imgur.com/PR1Y8ub.png)
     
 # Questions
 
