@@ -1,3 +1,10 @@
+# About S3 
+
+From [the product page](https://aws.amazon.com/s3/details/):
+
+> Amazon S3 stores data as objects within resources called "buckets". You can store as many objects as you want within a bucket, and write, read, and delete objects in your bucket. Objects can be up to 5 terabytes in size.
+You can control access to the bucket (who can create, delete, and retrieve objects in the bucket for example), view access logs for the bucket and its objects, and choose the AWS region where a bucket is stored to optimize for latency, minimize costs, or address regulatory requirements.
+
 # Steps
 
 1. Ensure that you have populated these directives on the `.env` file:
