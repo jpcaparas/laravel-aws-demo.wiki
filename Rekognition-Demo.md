@@ -9,7 +9,7 @@ From [the product page](https://aws.amazon.com/rekognition/):
 1. Ensure that you have populated these directive/s on the `.env` file:
     - `AWS_REKOGNITION_REGION`
 
-1. Run `php artisan config:cache`.
+1. Run `php artisan config:clear`.
 
 1. Send a `POST` request to the `aws/rekognition/upload` URI:
 
