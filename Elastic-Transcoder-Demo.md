@@ -56,7 +56,7 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
     _(In this case, it took less than 10 seconds for it to finish.)_
 
-1. Visit the bucket that stores transcoded files. Notice that the file has shrunk from 32MB to a measly 1MB after being transcoded and compressed in a matter of seconds, a fraction of the time it would have taken on a local server:
+1. Visit the bucket that stores transcoded files. Notice that the file has shrunk from `32MB` (`1920x1080`) to a measly `1MB` (`320x240`) after being transcoded and compressed in a matter of seconds, a fraction of the time it would have taken compared to transcoding it on a typical local server:
 
     ![transcode-success](https://i.imgur.com/6EyGpmwl.png)
     
