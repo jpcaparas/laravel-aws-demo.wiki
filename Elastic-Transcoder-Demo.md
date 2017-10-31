@@ -4,6 +4,22 @@ From [the product page](https://aws.amazon.com/elastictranscoder/):
 
 > Amazon Elastic Transcoder is media transcoding in the cloud. It is designed to be a highly scalable, easy to use and a cost effective way for developers and businesses to convert (or “transcode”) media files from their source format into versions that will playback on devices like smartphones, tablets and PCs. 
 
+# Steps
+
+_ET requires a bit of configuration because it is comprised of multiple AWS services acting in unison._
+
+1. On your AWS dashboard, select the ET service
+
+    ![et-service](https://i.imgur.com/VesGtBLl.png)
+
+1. Click _Create New Pipeline_. A pipeline is basically a "wiring" up of services needed to make ET work (e.g. S3, Simple Notification Service (SNS). 
+
+    It's advisable for the S3 buckets being created to be in the same region as the ET service to reduce latency (and thereby cost). 
+
+    ![et-pipeline](https://i.imgur.com/VubEmtRl.png)
+
+    Don't forget to add SNS notifications. These are basically interval webhooks sent to a public URL (which we'll configure later) containing information if the transcoding job has (a) started, (b) is progressing, (c) has failed, or (d) has succeeded.
+
 # Questions
 
 > Why Elastic Transcoder? Why can't I just use my own hardware to transcode the video files.
