@@ -53,6 +53,10 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 1. You should start receiving a continuous stream of notifications from AWS on where the transcoding job is at:
 
     ![transcode-progress](https://i.imgur.com/PR1Y8ub.png)
+
+1. Visit the bucket that stores transcoded files. Notice that the file has shrunk from 32MB to a measly 1MB after being transcoded and compressed in a matter of seconds, a fraction of the time it would have taken on a local server:
+
+    ![transcode-success](https://i.imgur.com/6EyGpmwl.png)
     
 # Questions
 
