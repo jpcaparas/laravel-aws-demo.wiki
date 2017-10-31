@@ -22,6 +22,38 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
     ![sns-notifications](https://i.imgur.com/Y7hzSsvl.png)
 
+1. We now configure notifications to send to our application's URL sending details of where the transcoding job is. You might be wondering how that's even possible, considering that we're developing locally. This is where [ngrok](https://ngrok.com/) shines. In a nutshell, ngrok allows you to create public-facing URLs for your local application by issuing a one liner on the application's working directory.
+
+    Run `ngrok http 8000` on your applications' current working directory and copy the public URL generated.
+
+    ![ngrok-url](https://i.imgur.com/cmxS4OUl.png)
+
+    Copy the `ARN`s of each topic we associated with the pipeline and set up subscriptions for them using our public URLs, using the `aws/et/transcode/subscriber` route (which listens for any webhooks sent by AWS' SNS).
+
+    ![topics-arns](https://i.imgur.com/kDohC1ql.png)
+
+    ![subscription-setup](https://i.imgur.com/m4qIfr5l.png)
+
+1. View your logs in real time with `tail -f storage/logs/*.log`
+
+1. Paste in the transcoding pipelines config values you set earlier as directives on the `.env` file:
+
+   - AWS_ET_REGION
+   - AWS_ET_PIPELINE_ID
+   - AWS_ET_BUCKET_IN
+   - AWS_ET_BUCKET_OUT
+   - AWS_ET_BUCKET_THUMBS
+
+1. Run `php artisan config:cache`.
+    
+1. Send a POST request to the `aws/et/transcode` URI. It should contain the file that is going to be transcoded. You can get a few free ones [here](http://standaloneinstaller.com/blog/big-list-of-sample-videos-for-testers-124.html):
+
+    ![post-request-to-transcode-uri](https://i.imgur.com/qh5gKuEl.png)
+
+1. You should start receiving a continuous stream of notifications from AWS on where the transcoding job is at:
+
+   
+    
 # Questions
 
 > Why Elastic Transcoder? Why can't I just use my own hardware to transcode the video files.
