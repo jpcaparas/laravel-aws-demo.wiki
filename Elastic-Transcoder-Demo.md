@@ -38,11 +38,11 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
 1. Paste in the transcoding pipelines config values you set earlier as directives on the `.env` file:
 
-   - AWS_ET_REGION
-   - AWS_ET_PIPELINE_ID
-   - AWS_ET_BUCKET_IN
-   - AWS_ET_BUCKET_OUT
-   - AWS_ET_BUCKET_THUMBS
+   - `AWS_ET_REGION`
+   - `AWS_ET_PIPELINE_ID`
+   - `AWS_ET_BUCKET_IN`
+   - `AWS_ET_BUCKET_OUT`
+   - `AWS_ET_BUCKET_THUMBS`
 
 1. Run `php artisan config:cache`.
     
