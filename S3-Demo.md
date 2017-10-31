@@ -11,7 +11,7 @@ You can control access to the bucket (who can create, delete, and retrieve objec
     - `AWS_S3_BUCKET_NAME`
     - `AWS_S3_REGION`
 
-1. Run `php artisan config:cache`.
+1. Run `php artisan config:clear`.
 
 1. Send a `POST` request to the `aws/s3/upload` URI:
 
