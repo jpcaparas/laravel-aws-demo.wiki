@@ -20,7 +20,7 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
     Don't forget to add SNS notifications. These are basically interval webhooks sent to a public URL (which we'll configure later) containing information if the transcoding job has (a) started, (b) is progressing, (c) has failed, or (d) has succeeded.
 
-    ![sns-notifications](https://i.imgur.com/Y7hzSsv.png)
+    ![sns-notifications](https://i.imgur.com/Y7hzSsvl.png)
 
 # Questions
 
