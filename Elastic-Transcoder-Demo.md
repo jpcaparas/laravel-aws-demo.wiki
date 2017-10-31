@@ -64,7 +64,7 @@ _ET requires a bit of configuration because it is comprised of multiple AWS serv
 
 > Why Elastic Transcoder? Why can't I just use my own hardware to transcode the video files.
 
-It comes down to scalability and ease-of-use.
+It comes down to scalability, concurrency, and ease-of-use.
 
 Suppose you are developing a high-traffic e-learning application. On spurts you get hundreds of students who, all at the same time, upload their assessment submissions in the form of video files. Thing is, they have neither time nor patience to figure out how transcoding and compression works. They just want to upload straight from their phones.
 
